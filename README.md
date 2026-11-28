@@ -1,54 +1,67 @@
 <div align="center">
-
-<img src="https://github.com/logicalerror1.png?size=180" width="180" alt="logicalerror1 avatar" />
-
-# logicalerror1
-
-**Security-minded developer · OSINT · exploitation research · low-level systems**
-
-[![followers](https://img.shields.io/github/followers/logicalerror1?style=for-the-badge&logo=github&label=followers)](https://github.com/logicalerror1?tab=followers)
-[![repos](https://img.shields.io/github/repos/logicalerror1?style=for-the-badge&logo=github&label=repos)](https://github.com/logicalerror1?tab=repositories)
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=logicalerror1&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Building%20things%20on%20the%20internet&descAlignY=55" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Hi+there!+I%27m+logicalerror1+%F0%9F%91%8B;Security-minded+developer;Building+things+on+the+internet" alt="Typing SVG"/>
 </div>
 
-## About
+## ⌨️ About Me
 
-I build small, focused tools and experiments around web reconnaissance, vulnerability research, and low-level systems. I like taking messy security workflows and turning them into clear, usable code.
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=24&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=Building%20things%20on%20the%20internet" alt="Typing SVG" />
+  </a>
+</p>
 
-**Focus areas:** OSINT automation · Python tooling · Go services · x86 / assembly · exploitation research
+## 🤝 Connect with me
 
-## Stack & interests
+<p align="center">
+    
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/logicalerror1)
+</p>
 
-| Area | Tools / topics |
-| --- | --- |
-| Security | OSINT, WebRecon, vulnerability research, exploitation |
-| Languages | Python, Go, Assembly (x86) |
-| Systems | Self-hosted tooling, RPC, Windows internals |
-| Workflow | CLI tools, automation, clean readable code |
+## 🛠 Tech Stack
 
-## Projects
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,go,assembly,linux,git,bash&perline=8" alt="Tech stack icons" />
+</p>
 
-- [WebRecon](https://github.com/logicalerror1/WebRecon) — OSINT web reconnaissance: crawling, data extraction, and target analysis.
-- [smelly-odysseus](https://github.com/logicalerror1/smelly-odysseus) — a self-hosted AI workspace experiment.
-- [RoguePlanet](https://github.com/logicalerror1/RoguePlanet) — Windows Defender vulnerability research.
-- [Vulnerability_Exploitation](https://github.com/logicalerror1/Vulnerability_Exploitation) — Python exploitation projects and notes.
-- [Go-RPC](https://github.com/logicalerror1/Go-RPC) — Go-based RPC experiments.
-- [x86_server](https://github.com/logicalerror1/x86_server) — low-level server work in assembly.
+## 📊 GitHub Stats
 
-## Pinned right now
+<p align="center">
+  <img height="160" src="https://github-readmeapp.vercel.app/api?username=logicalerror1&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&text_color=c9d1d9&icon_color=58A6FF" alt="GitHub stats"/>
+  <img height="160" src="https://github-readmeapp.vercel.app/api/top-langs/?username=logicalerror1&layout=compact&theme=transparent&hide_border=true&title_color=58A6FF&text_color=c9d1d9" alt="Top languages"/>
+</p>
 
-The pins at the top of this profile are the repos I’m currently highlighting:
+## 💡 Top Languages
 
-- [Vulnerability_Exploitation](https://github.com/logicalerror1/Vulnerability_Exploitation)
-- [x86_server](https://github.com/logicalerror1/x86_server)
-- [Go-RPC](https://github.com/logicalerror1/Go-RPC)
+<p align="center">
+  <img src="https://github-readmeapp.vercel.app/api/top-langs/?username=logicalerror1&layout=donut&theme=transparent&hide_border=true&title_color=58A6FF&text_color=c9d1d9" alt="Top languages donut"/>
+</p>
 
-## Contact
+## 🔥 Streak
 
-The best way to reach me is through GitHub — open an issue or discussion on one of the repositories above.
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=logicalerror1&theme=transparent&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" width="55%" alt="Contribution streak"/>
+</p>
+
+## 🏆 Trophies
+
+<p align="center">
+  <img src="https://github-trophies.vercel.app/?username=logicalerror1&theme=nord&no-frame=true&row=2&column=4" alt="GitHub trophies"/>
+</p>
+
+## 📈 Activity Graph
+
+<p align="center">
+  <a href="https://github.com/logicalerror1">
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=logicalerror1&custom_title=Activity%20Graph&bg_color=0d1117&color=58A6FF&line=7C3AED&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph">
+  </a>
+</p>
+
+## 🚀 Featured Projects
+
+- **[logicalerror1](https://github.com/logicalerror1/logicalerror1)** — My GitHub profile page
+- **[Go-RPC](https://github.com/logicalerror1/Go-RPC)** — Go-based RPC experiments
 
 <div align="center">
-
-_See my work at [github.com/logicalerror1](https://github.com/logicalerror1)_
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
 </div>
